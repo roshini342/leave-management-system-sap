@@ -3,22 +3,7 @@
 This project demonstrates how a **Leave Management System** can be built using the **ABAP RESTful Application Programming Model (RAP)** in the SAP Business Technology Platform (BTP) trial environment.  
 
 Employees can **submit leave requests**, and managers can **approve or reject** them directly through a modern **Fiori app**.  
-It showcases how backend business logic, database handling, and user interface can all come together in SAP’s cloud environment.
-
----
-
-## 📸 Project Highlights
-
-### Fiori App Preview
-*(auto-generated Fiori Elements app from OData service)*  
-![Fiori Preview](https://github.com/user-attachments/assets/77e80a52-9eec-42a6-be5e-e24ad5a321d8)
-
-Accepting/Rejecting Leave Request
-![Leave Status Update](https://github.com/user-attachments/assets/6c8e6d0c-063e-40fc-95fa-2ea8907745be)
-
-### Service Binding in Eclipse
-*(exposing the RAP Business Object as an OData V4 service)*  
-![Service Binding](https://github.com/user-attachments/assets/3611e45f-60c3-46b9-88d8-d32016a1beca)
+It showcases how backend business logic, database handling, and user interface can all come together in SAP’s cloud environment
 
 ---
 
